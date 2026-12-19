@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Race log</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="stylesheet" type="text/css" href="/styles/runningStyle.css?v=mxu9aq05">
+    <link rel="stylesheet" type="text/css" href="/styles/base.css?v=mxu9aq05">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata&family=Playfair+Display&family=Exo+2&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script>
+        // Apply the saved Extras setting before the page draws, so nothing flashes.
+        try { if (localStorage.getItem("extras") === "off") document.documentElement.classList.add("extras-off", "extras-fading"); } catch (e) {}
+    </script>
+</head>
+
+<body>
+    <button class="extrasToggle" type="button" role="switch" aria-checked="true" title="Show or hide the extra add-ons on this site">
+        <span class="extrasLabel">Extras (AI)</span>
+        <span class="extrasTrack" aria-hidden="true"><span class="extrasThumb"></span></span>
+    </button>
+
+    <p class="extrasNote">This page was created with AI. Turn <b>Extras</b> back on to view, or <a href="/">go home</a>.</p>
+
+
+    <div class="home">
+        <a href="/" class="underline">/home</a>
+    </div>
+
+
+    <div class="wrapper extra">
+        <div class="section runningPage raceLogPage">
+            <a href="/running/" class="backLink">← Running</a>
+            <h1 class="heading">Race log</h1>
+            <section class="activities">
+                <div class="yearPanel allPanel">
+                    <p class="yearSummary">6 races</p>
+                    <div class="logScrollHead"><div class="run sortBar">
+                        <button type="button" class="sortBtn runDate" data-sort="date" data-first="desc" aria-sort="descending">Date</button>
+                        <span></span>
+                        <span class="runStats">
+                            <button type="button" class="sortBtn" data-sort="miles" data-first="desc">Distance</button>
+                            <button type="button" class="sortBtn" data-sort="time" data-first="desc">Time</button>
+                            <button type="button" class="sortBtn" data-sort="pace" data-first="asc">Pace</button>
+                            <button type="button" class="sortBtn" data-sort="avgHr" data-first="desc">Avg HR</button>
+                            <button type="button" class="sortBtn" data-sort="maxHr" data-first="desc">Max HR</button>
+                            <button type="button" class="sortBtn" data-sort="cadence" data-first="desc">Cadence</button>
+                            <button type="button" class="sortBtn" data-sort="temp" data-first="desc">Temp</button>
+                            <span class="sortLabel">Conditions</span>
+                        </span>
+                        <span></span>
+                    </div></div>
+                    <div class="logScroll">
+                    <ul class="runList allRuns">
+                        <li class="run" data-date="2026-11-21" data-miles="13.373622895804129" data-time="7023.944976806641" data-pace="525" data-avg-hr="169" data-max-hr="189" data-cadence="173" data-temp="8">
+                            <span class="runDate">Nov 21, 2026</span>
+                            <span class="runName raceName">Philadelphia Marathon Weekend Patriot Challenge (13.1)</span>
+                            <span class="runStats">
+                                <span class="runStat"><b>13.4</b> mi</span>
+                                <span class="runStat">1:57:04</span>
+                                <span class="runStat">8:45 /mi</span>
+                                <span class="runStat" title="Average heart rate">169 bpm</span>
+                                <span class="runStat" title="Max heart rate">189 max</span>
+                                <span class="runStat" title="Average cadence">173 spm</span>
+                                <span class="runStat" title="Feels like 5°C">8°C</span>
+                                <span class="runStat runStatText" title="Humidity 77%">Overcast</span>
+                            </span>
+                            <span class="raceLinks">
+                                <span><a href="https://www.mychiptime.com/searchevent.php?id=17684" target="_blank" class="runLink">Chip</a></span>
+                                <span><a href="/running/25152577190/" class="runLink">Watch</a></span>
+                            </span>
+                        </li>
+                        <li class="run" data-date="2026-11-21" data-miles="5.043079543396253" data-time="2674.52197265625" data-pace="530" data-avg-hr="179" data-max-hr="197" data-cadence="173" data-temp="14">
+                            <span class="runDate">Nov 21, 2026</span>
+                            <span class="runName raceName">Philadelphia Marathon Weekend Patriot Challenge (8K)</span>
+                            <span class="runStats">
+                                <span class="runStat"><b>5.0</b> mi</span>
+                                <span class="runStat">44:35</span>
+                                <span class="runStat">8:50 /mi</span>
+                                <span class="runStat" title="Average heart rate">179 bpm</span>
+                                <span class="runStat" title="Max heart rate">197 max</span>
+                                <span class="runStat" title="Average cadence">173 spm</span>
+                                <span class="runStat" title="Temperature">14°C</span>
+                                <span class="runStat runStatText" title="Humidity 65%">Overcast</span>
+                            </span>
+                            <span class="raceLinks">
+                                <span><a href="https://www.mychiptime.com/searchevent.php?id=17684" target="_blank" class="runLink">Chip</a></span>
+                                <span><a href="/running/25154499024/" class="runLink">Watch</a></span>
+                            </span>
+                        </li>
+                        <li class="run" data-date="2026-10-31" data-miles="3.0464151731815883" data-time="1359.0499877929688" data-pace="446" data-avg-hr="181" data-max-hr="203" data-cadence="179" data-temp="13">
+                            <span class="runDate">Oct 31, 2026</span>
+                            <span class="runName raceName">La Carrera 5K Pilsen Chicago</span>
+                            <span class="runStats">
+                                <span class="runStat"><b>3.0</b> mi</span>
+                                <span class="runStat">22:39</span>
+                                <span class="runStat">7:26 /mi</span>
+                                <span class="runStat" title="Average heart rate">181 bpm</span>
+                                <span class="runStat" title="Max heart rate">203 max</span>
+                                <span class="runStat" title="Average cadence">179 spm</span>
+                                <span class="runStat" title="Feels like 11°C">13°C</span>
+                                <span class="runStat runStatText" title="Humidity 78%">Overcast</span>
+                            </span>
+                            <span class="raceLinks">
+                                <span><a href="https://results.raceroster.com/v3/events/qadm9pd94erwuqf6/race/306217?filter_search=" target="_blank" class="runLink">Chip</a></span>
+                                <span><a href="/running/24917073304/" class="runLink">Watch</a></span>
+                            </span>
+                        </li>
+                        <li class="run" data-date="2025-11-02" data-miles="6.272120814443649" data-time="3075" data-pace="490" data-avg-hr="183" data-max-hr="199" data-cadence="" data-temp="6">
+                            <span class="runDate">Nov 2, 2025</span>
+                            <span class="runName raceName">Hot Chocolate 10K</span>
+                            <span class="runStats">
+                                <span class="runStat"><b>6.3</b> mi</span>
+                                <span class="runStat">51:15</span>
+                                <span class="runStat">8:10 /mi</span>
+                                <span class="runStat" title="Average heart rate">183 bpm</span>
+                                <span class="runStat" title="Max heart rate">199 max</span>
+                                <span class="runStat runStatEmpty" title="Average cadence">–</span>
+                                <span class="runStat" title="Feels like 4°C">6°C</span>
+                                <span class="runStat runStatText" title="Humidity 92%">Light drizzle</span>
+                            </span>
+                            <span class="raceLinks">
+                                <span></span>
+                                <span><a href="/running/apple-20251102140058/" class="runLink">Watch</a></span>
+                            </span>
+                        </li>
+                        <li class="run" data-date="2025-08-02" data-miles="6.254722421061004" data-time="3218" data-pace="514" data-avg-hr="189" data-max-hr="206" data-cadence="" data-temp="20">
+                            <span class="runDate">Aug 2, 2025</span>
+                            <span class="runName raceName">Dim Sum &amp; Then Some</span>
+                            <span class="runStats">
+                                <span class="runStat"><b>6.3</b> mi</span>
+                                <span class="runStat">53:38</span>
+                                <span class="runStat">8:34 /mi</span>
+                                <span class="runStat" title="Average heart rate">189 bpm</span>
+                                <span class="runStat" title="Max heart rate">206 max</span>
+                                <span class="runStat runStatEmpty" title="Average cadence">–</span>
+                                <span class="runStat" title="Temperature">20°C</span>
+                                <span class="runStat runStatText" title="Humidity 81%">Mostly clear</span>
+                            </span>
+                            <span class="raceLinks">
+                                <span><a href="https://www.ItsRaceTime.com/Results.aspx?ID=3564" target="_blank" class="runLink">Chip</a></span>
+                                <span><a href="/running/apple-20250802130303/" class="runLink">Watch</a></span>
+                            </span>
+                        </li>
+                        <li class="run" data-date="2025-06-01" data-miles="13.282430605265251" data-time="6965" data-pace="524" data-avg-hr="192" data-max-hr="204" data-cadence="" data-temp="12">
+                            <span class="runDate">Jun 1, 2025</span>
+                            <span class="runName raceName">Chicago 13.1</span>
+                            <span class="runStats">
+                                <span class="runStat"><b>13.3</b> mi</span>
+                                <span class="runStat">1:56:05</span>
+                                <span class="runStat">8:44 /mi</span>
+                                <span class="runStat" title="Average heart rate">192 bpm</span>
+                                <span class="runStat" title="Max heart rate">204 max</span>
+                                <span class="runStat runStatEmpty" title="Average cadence">–</span>
+                                <span class="runStat" title="Feels like 9°C">12°C</span>
+                                <span class="runStat runStatText" title="Humidity 59%">Clear</span>
+                            </span>
+                            <span class="raceLinks">
+                                <span><a href="https://track.rtrt.me/e/BAHM2025#/tracker" target="_blank" class="runLink">Chip</a></span>
+                                <span><a href="/running/apple-20250601121509/" class="runLink">Watch</a></span>
+                            </span>
+                        </li>
+                    </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="/scripts/running.js?v=mxu9aq05"></script>
+
+    <script src="/scripts/extras.js?v=mxu9aq05"></script>
+</body>
+
+</html>

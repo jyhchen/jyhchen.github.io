@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Justin Chen</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="stylesheet" type="text/css" href="/styles/indexStyle.css?v=mxu9aq05">
+    <link rel="stylesheet" type="text/css" href="/styles/base.css?v=mxu9aq05">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata&family=Playfair+Display&family=Exo+2&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script>
+        // Apply the saved Extras setting before the page draws, so nothing flashes.
+        try { if (localStorage.getItem("extras") === "off") document.documentElement.classList.add("extras-off", "extras-fading"); } catch (e) {}
+    </script>
+</head>
+
+<body>
+    <button class="extrasToggle" type="button" role="switch" aria-checked="true" title="Show or hide the extra add-ons on this site">
+        <span class="extrasLabel">Extras (AI)</span>
+        <span class="extrasTrack" aria-hidden="true"><span class="extrasThumb"></span></span>
+    </button>
+
+
+    <nav class="navBar">
+        <li><a href="/about/" class="underline">About</a></li>
+        <li><a href="/projects/" class="underline">Projects</a></li>
+        <li><a href="/featured/" class="underline">Featured</a></li>
+        <li class="extra"><a href="/running/" class="underline">Running</a></li>
+        <li><a href="https://jstinchen.medium.com/" class="underline" target="_blank">Blog</a></li>
+        <li><a href="/docs/resume.pdf" class="underline" target="_blank">Resume</a></li>
+    </nav>
+
+    <div class="wrapper">
+        <div class="main">
+            <img class="profile-picture" src="/images/index_pfp.jpg" width=250em alt="Justin Chen">
+            <h1 class="name">Hey, I&#39;m Justin</h1>
+            <h3 class="subheading">Northeastern University &#39;23</h3>
+            <h4 class="subtitle">
+                <p>analytical thinker, passionate learner, baseball nerd</p>
+            </h4>
+
+            <nav class="social-links">
+                <a href="https://twitter.com/jstinchen" class="fa fa-twitter fa-2x" target="_blank" aria-label="twitter"><svg class="xLogo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                <a href="https://github.com/jyhchen" class="fa fa-github fa-2x" target="_blank" aria-label="github"></a>
+                <a href="https://linkedin.com/in/justinyhc" class="fa fa-linkedin fa-2x" target="_blank" aria-label="linkedin"></a>
+                <a href="https://www.strava.com/athletes/97076761" class="fa fa-strava fa-2x" target="_blank" aria-label="strava"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"/></svg></a>
+            </nav>
+        </div>
+    </div>
+    <aside class="ticker extra" aria-label="Recent game logs">
+        <a class="tickerBug" href="/nba-tracker/" title="Every game, by season">Curry/Poole/Podz Tracker</a>
+        <div class="tickerWindow">
+            <div class="tickerTrack">
+                <div class="tickerRun">
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 18 vs ORL</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910137" target="_blank" aria-label="Poole Dec 18 box score: L 101-97">L 101-97</a>
+            <span><b>8</b> PTS · 2 REB · 0 AST · 3-12 FG · 2-8 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Dec 18 @ TOR</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910139" target="_blank" aria-label="Curry Dec 18 box score: L 115-112">L 115-112</a>
+            <span><b>19</b> PTS · 7 REB · 7 AST · 5-12 FG · 2-7 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 18 @ TOR</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910139" target="_blank" aria-label="Podz Dec 18 box score: L 115-112">L 115-112</a>
+            <span><b>14</b> PTS · 6 REB · 4 AST · 6-15 FG · 2-7 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 16 vs DAL</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910122" target="_blank" aria-label="Poole Dec 16 box score: L 124-118">L 124-118</a>
+            <span><b>8</b> PTS · 2 REB · 0 AST · 3-7 FG · 2-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 16 @ IND</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910120" target="_blank" aria-label="Podz Dec 16 box score: L 129-106">L 129-106</a>
+            <span><b>26</b> PTS · 4 REB · 4 AST · 7-11 FG · 2-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Dec 14 @ MEM</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910110" target="_blank" aria-label="Curry Dec 14 box score: L 135-129">L 135-129</a>
+            <span><b>40</b> PTS · 4 REB · 3 AST · 13-23 FG · 8-14 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 14 @ MEM</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910110" target="_blank" aria-label="Podz Dec 14 box score: L 135-129">L 135-129</a>
+            <span><b>4</b> PTS · 6 REB · 5 AST · 1-7 FG · 1-4 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 14 @ DET</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401910105" target="_blank" aria-label="Poole Dec 14 box score: W 108-106">W 108-106</a>
+            <span><b>10</b> PTS · 1 REB · 2 AST · 4-8 FG · 2-4 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 13 vs BOS</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910098" target="_blank" aria-label="Poole Dec 13 box score: L 115-105">L 115-105</a>
+            <span><b>3</b> PTS · 1 REB · 2 AST · 1-3 FG · 1-2 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Dec 12 @ CLE</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401910093" target="_blank" aria-label="Curry Dec 12 box score: W 116-106">W 116-106</a>
+            <span><b>24</b> PTS · 4 REB · 2 AST · 9-16 FG · 3-9 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 12 @ CLE</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401910093" target="_blank" aria-label="Podz Dec 12 box score: W 116-106">W 116-106</a>
+            <span><b>24</b> PTS · 6 REB · 6 AST · 8-10 FG · 4-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Dec 10 vs DEN</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401937114" target="_blank" aria-label="Curry Dec 10 box score: W 142-117">W 142-117</a>
+            <span><b>23</b> PTS · 1 REB · 6 AST · 7-15 FG · 6-12 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 10 vs DEN</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401937114" target="_blank" aria-label="Podz Dec 10 box score: W 142-117">W 142-117</a>
+            <span><b>23</b> PTS · 7 REB · 7 AST · 9-9 FG · 3-3 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 10 @ BKN</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401937110" target="_blank" aria-label="Poole Dec 10 box score: L 121-116 OT">L 121-116 OT</a>
+            <span><b>8</b> PTS · 3 REB · 3 AST · 1-5 FG · 1-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Dec 7 @ NO</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401937106" target="_blank" aria-label="Curry Dec 7 box score: W 120-119">W 120-119</a>
+            <span><b>47</b> PTS · 2 REB · 3 AST · 14-21 FG · 9-12 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 7 vs GS</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401937106" target="_blank" aria-label="Poole Dec 7 box score: L 120-119">L 120-119</a>
+            <span><b>13</b> PTS · 1 REB · 3 AST · 5-8 FG · 3-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 7 @ NO</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401937106" target="_blank" aria-label="Podz Dec 7 box score: W 120-119">W 120-119</a>
+            <span><b>12</b> PTS · 9 REB · 1 AST · 4-11 FG · 3-8 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 2 vs LAL</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910081" target="_blank" aria-label="Poole Dec 2 box score: L 129-123">L 129-123</a>
+            <span><b>6</b> PTS · 0 REB · 2 AST · 2-6 FG · 1-3 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 1 vs UTAH</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910075" target="_blank" aria-label="Podz Dec 1 box score: L 114-110">L 114-110</a>
+            <span><b>21</b> PTS · 3 REB · 5 AST · 7-14 FG · 3-8 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Nov 30 @ SAC</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401910067" target="_blank" aria-label="Poole Nov 30 box score: W 113-105">W 113-105</a>
+            <span><b>10</b> PTS · 2 REB · 3 AST · 3-8 FG · 2-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Nov 29 vs LAC</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401910059" target="_blank" aria-label="Podz Nov 29 box score: W 105-103">W 105-103</a>
+            <span><b>24</b> PTS · 2 REB · 2 AST · 9-15 FG · 5-10 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Nov 29 @ POR</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910058" target="_blank" aria-label="Poole Nov 29 box score: L 112-109">L 112-109</a>
+            <span><b>23</b> PTS · 1 REB · 0 AST · 5-13 FG · 3-8 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Nov 27 @ LAC</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909335" target="_blank" aria-label="Poole Nov 27 box score: W 105-104">W 105-104</a>
+            <span><b>16</b> PTS · 5 REB · 2 AST · 4-10 FG · 3-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Nov 27 @ POR</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401909336" target="_blank" aria-label="Podz Nov 27 box score: L 116-94">L 116-94</a>
+            <span><b>16</b> PTS · 4 REB · 4 AST · 5-11 FG · 3-7 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Nov 25 vs SAC</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909324" target="_blank" aria-label="Podz Nov 25 box score: W 129-110">W 129-110</a>
+            <span><b>13</b> PTS · 2 REB · 6 AST · 5-9 FG · 3-6 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Nov 11 @ HOU</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401909974" target="_blank" aria-label="Curry Nov 11 box score: L 115-108">L 115-108</a>
+            <span><b>3</b> PTS · 0 REB · 0 AST · 1-3 FG · 1-2 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Nov 9 vs NO</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909959" target="_blank" aria-label="Curry Nov 9 box score: W 138-87">W 138-87</a>
+            <span><b>25</b> PTS · 5 REB · 2 AST · 6-10 FG · 4-7 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Nov 7 vs ORL</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909942" target="_blank" aria-label="Curry Nov 7 box score: W 126-119 OT">W 126-119 OT</a>
+            <span><b>41</b> PTS · 6 REB · 6 AST · 13-19 FG · 5-10 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Nov 5 vs MIA</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909937" target="_blank" aria-label="Curry Nov 5 box score: W 120-100">W 120-100</a>
+            <span><b>29</b> PTS · 1 REB · 4 AST · 9-19 FG · 6-12 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Nov 2 vs PHX</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909919" target="_blank" aria-label="Curry Nov 2 box score: W 116-113">W 116-113</a>
+            <span><b>34</b> PTS · 6 REB · 7 AST · 9-21 FG · 5-13 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span></div>
+                <div class="tickerRun" aria-hidden="true">
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 18 vs ORL</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910137" target="_blank" aria-label="Poole Dec 18 box score: L 101-97">L 101-97</a>
+            <span><b>8</b> PTS · 2 REB · 0 AST · 3-12 FG · 2-8 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Dec 18 @ TOR</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910139" target="_blank" aria-label="Curry Dec 18 box score: L 115-112">L 115-112</a>
+            <span><b>19</b> PTS · 7 REB · 7 AST · 5-12 FG · 2-7 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 18 @ TOR</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910139" target="_blank" aria-label="Podz Dec 18 box score: L 115-112">L 115-112</a>
+            <span><b>14</b> PTS · 6 REB · 4 AST · 6-15 FG · 2-7 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 16 vs DAL</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910122" target="_blank" aria-label="Poole Dec 16 box score: L 124-118">L 124-118</a>
+            <span><b>8</b> PTS · 2 REB · 0 AST · 3-7 FG · 2-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 16 @ IND</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910120" target="_blank" aria-label="Podz Dec 16 box score: L 129-106">L 129-106</a>
+            <span><b>26</b> PTS · 4 REB · 4 AST · 7-11 FG · 2-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Dec 14 @ MEM</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910110" target="_blank" aria-label="Curry Dec 14 box score: L 135-129">L 135-129</a>
+            <span><b>40</b> PTS · 4 REB · 3 AST · 13-23 FG · 8-14 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 14 @ MEM</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910110" target="_blank" aria-label="Podz Dec 14 box score: L 135-129">L 135-129</a>
+            <span><b>4</b> PTS · 6 REB · 5 AST · 1-7 FG · 1-4 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 14 @ DET</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401910105" target="_blank" aria-label="Poole Dec 14 box score: W 108-106">W 108-106</a>
+            <span><b>10</b> PTS · 1 REB · 2 AST · 4-8 FG · 2-4 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 13 vs BOS</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910098" target="_blank" aria-label="Poole Dec 13 box score: L 115-105">L 115-105</a>
+            <span><b>3</b> PTS · 1 REB · 2 AST · 1-3 FG · 1-2 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Dec 12 @ CLE</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401910093" target="_blank" aria-label="Curry Dec 12 box score: W 116-106">W 116-106</a>
+            <span><b>24</b> PTS · 4 REB · 2 AST · 9-16 FG · 3-9 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 12 @ CLE</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401910093" target="_blank" aria-label="Podz Dec 12 box score: W 116-106">W 116-106</a>
+            <span><b>24</b> PTS · 6 REB · 6 AST · 8-10 FG · 4-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Dec 10 vs DEN</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401937114" target="_blank" aria-label="Curry Dec 10 box score: W 142-117">W 142-117</a>
+            <span><b>23</b> PTS · 1 REB · 6 AST · 7-15 FG · 6-12 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 10 vs DEN</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401937114" target="_blank" aria-label="Podz Dec 10 box score: W 142-117">W 142-117</a>
+            <span><b>23</b> PTS · 7 REB · 7 AST · 9-9 FG · 3-3 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 10 @ BKN</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401937110" target="_blank" aria-label="Poole Dec 10 box score: L 121-116 OT">L 121-116 OT</a>
+            <span><b>8</b> PTS · 3 REB · 3 AST · 1-5 FG · 1-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Dec 7 @ NO</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401937106" target="_blank" aria-label="Curry Dec 7 box score: W 120-119">W 120-119</a>
+            <span><b>47</b> PTS · 2 REB · 3 AST · 14-21 FG · 9-12 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 7 vs GS</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401937106" target="_blank" aria-label="Poole Dec 7 box score: L 120-119">L 120-119</a>
+            <span><b>13</b> PTS · 1 REB · 3 AST · 5-8 FG · 3-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 7 @ NO</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401937106" target="_blank" aria-label="Podz Dec 7 box score: W 120-119">W 120-119</a>
+            <span><b>12</b> PTS · 9 REB · 1 AST · 4-11 FG · 3-8 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Dec 2 vs LAL</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910081" target="_blank" aria-label="Poole Dec 2 box score: L 129-123">L 129-123</a>
+            <span><b>6</b> PTS · 0 REB · 2 AST · 2-6 FG · 1-3 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Dec 1 vs UTAH</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910075" target="_blank" aria-label="Podz Dec 1 box score: L 114-110">L 114-110</a>
+            <span><b>21</b> PTS · 3 REB · 5 AST · 7-14 FG · 3-8 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Nov 30 @ SAC</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401910067" target="_blank" aria-label="Poole Nov 30 box score: W 113-105">W 113-105</a>
+            <span><b>10</b> PTS · 2 REB · 3 AST · 3-8 FG · 2-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Nov 29 vs LAC</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401910059" target="_blank" aria-label="Podz Nov 29 box score: W 105-103">W 105-103</a>
+            <span><b>24</b> PTS · 2 REB · 2 AST · 9-15 FG · 5-10 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Nov 29 @ POR</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401910058" target="_blank" aria-label="Poole Nov 29 box score: L 112-109">L 112-109</a>
+            <span><b>23</b> PTS · 1 REB · 0 AST · 5-13 FG · 3-8 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Poole:</span>
+            <span class="tickWhen">Nov 27 @ LAC</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909335" target="_blank" aria-label="Poole Nov 27 box score: W 105-104">W 105-104</a>
+            <span><b>16</b> PTS · 5 REB · 2 AST · 4-10 FG · 3-5 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Nov 27 @ POR</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401909336" target="_blank" aria-label="Podz Nov 27 box score: L 116-94">L 116-94</a>
+            <span><b>16</b> PTS · 4 REB · 4 AST · 5-11 FG · 3-7 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Podz:</span>
+            <span class="tickWhen">Nov 25 vs SAC</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909324" target="_blank" aria-label="Podz Nov 25 box score: W 129-110">W 129-110</a>
+            <span><b>13</b> PTS · 2 REB · 6 AST · 5-9 FG · 3-6 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Nov 11 @ HOU</span>
+            <a class="tickResult tickL" href="https://www.espn.com/nba/boxscore/_/gameId/401909974" target="_blank" aria-label="Curry Nov 11 box score: L 115-108">L 115-108</a>
+            <span><b>3</b> PTS · 0 REB · 0 AST · 1-3 FG · 1-2 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Nov 9 vs NO</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909959" target="_blank" aria-label="Curry Nov 9 box score: W 138-87">W 138-87</a>
+            <span><b>25</b> PTS · 5 REB · 2 AST · 6-10 FG · 4-7 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Nov 7 vs ORL</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909942" target="_blank" aria-label="Curry Nov 7 box score: W 126-119 OT">W 126-119 OT</a>
+            <span><b>41</b> PTS · 6 REB · 6 AST · 13-19 FG · 5-10 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Nov 5 vs MIA</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909937" target="_blank" aria-label="Curry Nov 5 box score: W 120-100">W 120-100</a>
+            <span><b>29</b> PTS · 1 REB · 4 AST · 9-19 FG · 6-12 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span>
+        <span class="tickGame">
+            <span class="tickPlayer">Curry:</span>
+            <span class="tickWhen">Nov 2 vs PHX</span>
+            <a class="tickResult tickW" href="https://www.espn.com/nba/boxscore/_/gameId/401909919" target="_blank" aria-label="Curry Nov 2 box score: W 116-113">W 116-113</a>
+            <span><b>34</b> PTS · 6 REB · 7 AST · 9-21 FG · 5-13 3PT</span>
+        </span>
+        <span class="tickDot" aria-hidden="true">●</span></div>
+            </div>
+        </div>
+    </aside>
+    <script>
+        // Same reading speed however long the crawl is: PX_PER_SEC pixels a second.
+        // Measured again once the site's font has loaded, since that changes the width.
+        (function () {
+            var PX_PER_SEC = 35;
+            var run = document.querySelector(".tickerRun");
+            var track = document.querySelector(".tickerTrack");
+            if (!run || !track) return;
+            function setSpeed() {
+                if (run.offsetWidth) track.style.animationDuration = run.offsetWidth / PX_PER_SEC + "s";
+            }
+            setSpeed();
+            if (document.fonts) document.fonts.ready.then(setSpeed);
+        })();
+    </script>
+
+    <script src="/scripts/extras.js?v=mxu9aq05"></script>
+</body>
+
+</html>

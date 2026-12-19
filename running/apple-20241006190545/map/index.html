@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Afternoon run · Oct 6 · map</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="stylesheet" type="text/css" href="/styles/runningStyle.css?v=mxu9aq05">
+    <link rel="stylesheet" type="text/css" href="/styles/base.css?v=mxu9aq05">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata&family=Playfair+Display&family=Exo+2&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script>
+        // Apply the saved Extras setting before the page draws, so nothing flashes.
+        try { if (localStorage.getItem("extras") === "off") document.documentElement.classList.add("extras-off", "extras-fading"); } catch (e) {}
+    </script>
+</head>
+
+<body>
+    <button class="extrasToggle" type="button" role="switch" aria-checked="true" title="Show or hide the extra add-ons on this site">
+        <span class="extrasLabel">Extras (AI)</span>
+        <span class="extrasTrack" aria-hidden="true"><span class="extrasThumb"></span></span>
+    </button>
+
+    <p class="extrasNote">This page was created with AI. Turn <b>Extras</b> back on to view, or <a href="/">go home</a>.</p>
+
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+    <div class="fullMapPage runMapPage extra">
+        <div class="fullMapBar">
+            <a href="/running/apple-20241006190545/" class="backLink">← Full data</a>
+            <span class="statLabel">Afternoon run · Oct 6 <span class="mapNote">· start and finish hidden</span></span>
+            <span class="mapPickers">
+            <label class="routeColorPicker mapViewPicker">View
+            <select autocomplete="off" class="mapViewSelect">
+                <option value="course">Course</option>
+                <option value="map">Map flyover (BETA)</option>
+                <option value="satellite">Satellite flyover (BETA)</option>
+            </select>
+            </label>
+            <label class="routeColorPicker mapRunnerPicker extra" hidden>Runner
+            <select autocomplete="off" class="mapRunnerSelect">
+                <option value="dot">Dot</option>
+                <option value="sahur">Tung Tung Tung Sahur</option>
+                <option value="corn">Corn</option>
+            </select>
+            </label>
+            <label class="routeColorPicker mapCameraPicker" hidden>Camera
+            <select autocomplete="off" class="mapCameraSelect">
+                <option value="back" selected>Back</option>
+                <option value="front">Front</option>
+            </select>
+            </label>
+            <label class="routeColorPicker">Color by
+            <select autocomplete="off" class="routeColorSelect">
+                <option value="none">None</option>
+                <option value="pace">Pace</option>
+                <option value="hr">Heart rate</option>
+                <option value="elev">Elevation</option>
+                <option value="grade">Elevation gain</option>
+                <option value="cadence">Cadence</option>
+            </select>
+            </label>
+            </span>
+        </div>
+        <div id="runMap" class="runMap fullMap" data-full data-fast-at="0.437" data-segments='[&quot;_pp~FjlxuOU?Q?Q?Q?Q@SBS?Q@S@Q?S@M?S@S@S?U@S?Q?Q@O@S?SAQ@M@O?O?S?S?Q?O?SASAQ?QBO?SAS?Q@SAQ?S?Q?Q@O?SD?VFV?Z@Z@X?Z?ZAR@X@V?T@V?V?XAX?X?XATBVBV?T?TAZAXDTNLR?R?PAP?RAT?NAL?L?L?L?&quot;]' data-color-route='[[[41.86896,-87.6207,447,176,612,109,0.25,null],[41.86907,-87.6207,450,176,611,112,0.26,null],[41.86916,-87.6207,450,176,610,115,0.26,null],[41.86925,-87.6207,452,176,610,118,0.27,null],[41.86934,-87.6207,456,176,609,121,0.28,null],[41.86943,-87.62071,457,176,609,124,0.28,null],[41.86953,-87.62073,456,176,608,127,0.29,null],[41.86963,-87.62073,456,176,607,130,0.3,null],[41.86972,-87.62074,457,176,607,133,0.3,null],[41.86982,-87.62075,457,176,607,136,0.31,null],[41.86991,-87.62075,459,176,607,139,0.32,null],[41.87001,-87.62076,459,176,608,142,0.32,null],[41.87008,-87.62076,459,176,608,144,0.33,null],[41.87018,-87.62077,463,176,608,147,0.33,null],[41.87028,-87.62078,463,176,608,150,0.34,null],[41.87038,-87.62078,465,176,609,153,0.35,null],[41.87049,-87.62079,464,176,610,156,0.36,null],[41.87059,-87.62079,464,176,610,159,0.36,null],[41.87068,-87.62079,465,176,611,162,0.37,null],[41.87077,-87.6208,465,176,610,165,0.38,null],[41.87085,-87.62081,465,176,610,168,0.38,null],[41.87095,-87.62081,465,176,610,171,0.39,null],[41.87105,-87.6208,465,176,610,174,0.39,null],[41.87114,-87.62081,465,176,611,177,0.4,null],[41.87121,-87.62082,465,176,610,180,0.41,null],[41.87129,-87.62082,472,176,610,183,0.41,null],[41.87137,-87.62082,470,176,608,186,0.42,null],[41.87147,-87.62082,471,176,608,189,0.42,null],[41.87157,-87.62082,469,176,606,192,0.43,null],[41.87166,-87.62082,469,176,605,195,0.44,null],[41.87174,-87.62082,468,176,605,198,0.44,null],[41.87184,-87.62081,470,176,605,201,0.45,null],[41.87194,-87.6208,469,176,605,204,0.46,null],[41.87203,-87.6208,469,176,606,207,0.46,null],[41.87212,-87.62082,467,176,606,210,0.47,null],[41.8722,-87.62082,467,176,606,213,0.47,null],[41.8723,-87.62081,472,176,606,216,0.48,null],[41.8724,-87.62081,473,176,606,219,0.49,null],[41.87249,-87.62082,472,176,606,222,0.49,null],[41.87259,-87.62081,471,176,606,225,0.5,null],[41.87268,-87.62081,470,176,606,228,0.51,null],[41.87278,-87.62081,471,176,606,231,0.51,null],[41.87287,-87.62081,471,176,606,234,0.52,null],[41.87296,-87.62082,467,176,606,237,0.53,null],[41.87304,-87.62082,465,176,606,240,0.53,null],[41.87314,-87.62085,466,176,607,244,0.54,null],[41.87314,-87.62097,467,176,607,247,0.54,null],[41.8731,-87.62109,469,176,607,250,0.55,null],[41.8731,-87.62123,468,176,608,253,0.56,null],[41.87309,-87.62137,466,176,609,256,0.57,null],[41.87308,-87.6215,475,176,609,259,0.57,null],[41.87308,-87.62164,476,176,610,262,0.58,null],[41.87308,-87.62178,473,176,610,265,0.59,null],[41.87309,-87.62188,473,176,610,267,0.59,null],[41.87308,-87.62201,472,176,610,270,0.6,null],[41.87307,-87.62213,475,176,610,273,0.6,null],[41.87307,-87.62224,472,176,608,276,0.61,null],[41.87306,-87.62236,472,176,608,279,0.62,null],[41.87306,-87.62248,468,176,606,282,0.62,null],[41.87306,-87.62261,469,176,606,285,0.63,null],[41.87307,-87.62274,465,176,606,288,0.64,null],[41.87307,-87.62287,465,176,606,291,0.64,null],[41.87307,-87.623,460,176,606,294,0.65,null],[41.87308,-87.62311,460,176,606,297,0.66,null],[41.87306,-87.62323,453,176,606,300,0.66,null],[41.87304,-87.62335,454,176,606,303,0.67,null],[41.87304,-87.62346,450,176,605,306,0.67,null],[41.87304,-87.62357,452,176,605,309,0.68,null],[41.87305,-87.62371,446,176,604,312,0.69,null],[41.87306,-87.62384,446,176,603,315,0.69,null],[41.87303,-87.62395,441,176,603,319,0.7,null],[41.87295,-87.62402,443,176,602,323,0.71,null],[41.87285,-87.62402,439,176,602,326,0.71,null],[41.87275,-87.62402,439,176,602,329,0.72,null],[41.87266,-87.62401,433,176,602,332,0.73,null],[41.87257,-87.62401,433,176,602,335,0.73,null],[41.87247,-87.624,429,176,602,338,0.74,null],[41.87236,-87.624,428,176,602,341,0.75,null],[41.87228,-87.62399,427,176,602,343,0.75,null],[41.87221,-87.62399,426,176,602,345,0.76,null],[41.87214,-87.62399,426,176,601,347,0.76,null],[41.87207,-87.62399,420,176,601,349,0.77,null],[41.872,-87.62399,420,176,601,351,0.77,null]]]'></div>
+        <div class="paceLegend" hidden>
+            <span class="paceLegendEnd"><span class="legendLowLabel"></span> <b class="legendLow"></b></span>
+            <span class="paceLegendBar" aria-hidden="true"></span>
+            <span class="paceLegendEnd"><b class="legendHigh"></b> <span class="legendHighLabel"></span></span>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="/scripts/running.js?v=mxu9aq05"></script>
+    <script src="/scripts/flyover-runners.js?v=mxu9aq05"></script>
+    <script src="/scripts/run-flyover.js?v=mxu9aq05"></script>
+    <script src="/scripts/run-share.js?v=mxu9aq05"></script>
+
+    <script src="/scripts/extras.js?v=mxu9aq05"></script>
+</body>
+
+</html>
