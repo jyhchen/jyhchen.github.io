@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Curry/Poole/Podz Tracker (BETA)</title>
+    <link rel="icon" type="image/jpeg" href="/images/profile.jpg?v=492ee647">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?v=492ee647">
+    <link rel="apple-touch-icon" href="/images/profile.jpg?v=492ee647">
+    <link rel="stylesheet" type="text/css" href="/styles/runningStyle.css?v=my4z3kv1">
+    <link rel="stylesheet" type="text/css" href="/styles/base.css?v=my4z3kv1">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata&family=Exo+2&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script>
+        // Apply the saved Extras setting before the page draws, so nothing flashes.
+        try { if (localStorage.getItem("extras") === "off") document.documentElement.classList.add("extras-off", "extras-fading"); } catch (e) {}
+    </script>
+</head>
+
+<body>
+    <button class="extrasToggle" type="button" role="switch" aria-checked="true" title="Show or hide the extra add-ons on this site">
+        <span class="extrasLabel">Extras (AI)</span>
+        <span class="extrasTrack" aria-hidden="true"><span class="extrasThumb"></span></span>
+    </button>
+
+    <p class="extrasNote">This page was created with AI. Turn <b>Extras</b> back on to view, or <a href="/">go home</a>.</p>
+
+
+    <div class="home">
+        <a href="/" class="underline">/home</a>
+    </div>
+
+
+    <div class="wrapper extra">
+        <div class="section runningPage trackerPage">
+            <h1 class="heading">Curry/Poole/Podz Tracker <span class="betaTag">BETA</span></h1>
+            <p class="sandboxIntro">Every game of their careers: regular season, play-in and playoffs.</p>
+            <div class="trackerControls">
+                <label class="sandboxField">Player
+                    <select autocomplete="off" class="trackerSelect" data-player-select>
+                        <option value="all">All</option>
+                        <option value="3975" data-seasons="2027,2026,2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015,2014,2013,2012,2011,2010">Stephen Curry</option>
+                        <option value="4277956" data-seasons="2027,2026,2025,2024,2023,2022,2021,2020">Jordan Poole</option>
+                        <option value="4709138" data-seasons="2027,2026,2025,2024">Brandin Podziemski</option>
+                    </select>
+                </label>
+                <label class="sandboxField">Season
+                    <select autocomplete="off" class="trackerSelect" data-season-select>
+                        <option value="recent">Last 10 games</option>
+                        <option value="2027">2026-27</option>
+                        <option value="2026">2025-26</option>
+                        <option value="2025">2024-25</option>
+                        <option value="2024">2023-24</option>
+                        <option value="2023">2022-23</option>
+                        <option value="2022">2021-22</option>
+                        <option value="2021">2020-21</option>
+                        <option value="2020">2019-20</option>
+                        <option value="2019">2018-19</option>
+                        <option value="2018">2017-18</option>
+                        <option value="2017">2016-17</option>
+                        <option value="2016">2015-16</option>
+                        <option value="2015">2014-15</option>
+                        <option value="2014">2013-14</option>
+                        <option value="2013">2012-13</option>
+                        <option value="2012">2011-12</option>
+                        <option value="2011">2010-11</option>
+                        <option value="2010">2009-10</option>
+                    </select>
+                </label>
+            </div>
+            <div class="trackerPlayers">
+            <section class="activities trackerPlayer" data-player="3975">
+                <h2 class="monthHeading">Stephen Curry</h2>
+                <p class="yearSummary" data-summary></p>
+                <div class="logScrollHead"><div class="run sortBar gameRow">
+                    <button type="button" class="sortBtn runDate" data-sort="date" data-first="desc" aria-sort="descending">Date</button>
+                    <button type="button" class="sortBtn gameOpp" data-sort="opp" data-first="asc">Opp</button>
+                    <button type="button" class="sortBtn gameResult" data-sort="margin" data-first="desc">Result</button>
+                    <span class="runStats">
+                        <button type="button" class="sortBtn" data-sort="0" data-first="desc">MIN</button>
+                        <button type="button" class="sortBtn" data-sort="1" data-first="desc">FG</button>
+                        <button type="button" class="sortBtn" data-sort="2" data-first="desc">FG%</button>
+                        <button type="button" class="sortBtn" data-sort="3" data-first="desc">3PT</button>
+                        <button type="button" class="sortBtn" data-sort="4" data-first="desc">3P%</button>
+                        <button type="button" class="sortBtn" data-sort="5" data-first="desc">FT</button>
+                        <button type="button" class="sortBtn" data-sort="6" data-first="desc">FT%</button>
+                        <button type="button" class="sortBtn" data-sort="ts" data-first="desc" title="True shooting: points per shot, counting free throws">TS%</button>
+                        <button type="button" class="sortBtn" data-sort="efg" data-first="desc" title="Effective field goal %: threes count 1.5 times">eFG%</button>
+                        <button type="button" class="sortBtn" data-sort="7" data-first="desc">REB</button>
+                        <button type="button" class="sortBtn" data-sort="8" data-first="desc">AST</button>
+                        <button type="button" class="sortBtn" data-sort="9" data-first="desc">BLK</button>
+                        <button type="button" class="sortBtn" data-sort="10" data-first="desc">STL</button>
+                        <button type="button" class="sortBtn" data-sort="11" data-first="desc">PF</button>
+                        <button type="button" class="sortBtn" data-sort="12" data-first="desc">TO</button>
+                        <button type="button" class="sortBtn" data-sort="13" data-first="desc">PTS</button>
+                    </span>
+                </div></div>
+                <div class="logScroll">
+                    <ul class="runList gameList"></ul>
+                </div>
+                <script type="application/json" class="recentGames">[["2026-12-26T03:30:00.000+00:00",2027,"reg","GS","vs","DEN","L","116-108","401909101","30","6-13","46.2","4-10","40.0","7-7","100.0","3","2","1","0","2","6","23"],["2026-12-24T03:30:00.000+00:00",2027,"reg","GS","@","LAC","L","114-109","401910186","31","8-22","36.4","5-17","29.4","11-11","100.0","10","3","1","2","0","1","32"],["2026-12-21T01:00:00.000+00:00",2027,"reg","GS","@","MIL","W","116-101","401910157","31","9-16","56.3","6-11","54.5","7-9","77.8","2","6","0","1","1","4","31"],["2026-12-19T00:00:00.000+00:00",2027,"reg","GS","@","TOR","L","115-112","401910139","34","5-12","41.7","2-7","28.6","7-7","100.0","7","7","0","0","1","1","19"],["2026-12-15T01:00:00.000+00:00",2027,"reg","GS","@","MEM","L","135-129","401910110","33","13-23","56.5","8-14","57.1","6-6","100.0","4","3","1","0","1","0","40"],["2026-12-13T01:00:00.000+00:00",2027,"reg","GS","@","CLE","W","116-106","401910093","30","9-16","56.3","3-9","33.3","3-3","100.0","4","2","0","0","1","2","24"],["2026-12-11T03:00:00.000+00:00",2027,"reg","GS","vs","DEN","W","142-117","401937114","27","7-15","46.7","6-12","50.0","3-3","100.0","1","6","1","2","1","5","23"],["2026-12-08T01:00:00.000+00:00",2027,"reg","GS","@","NO","W","120-119","401937106","31","14-21","66.7","9-12","75.0","10-11","90.9","2","3","0","0","0","2","47"],["2026-11-12T02:30:00.000+00:00",2027,"reg","GS","@","HOU","L","115-108","401909974","6","1-3","33.3","1-2","50.0","0-0","0.0","0","0","0","0","0","1","3"],["2026-11-10T03:00:00.000+00:00",2027,"reg","GS","vs","NO","W","138-87","401909959","21","6-10","60.0","4-7","57.1","9-9","100.0","5","2","0","0","0","1","25"]]</script>
+            </section>
+            <section class="activities trackerPlayer" data-player="4277956">
+                <h2 class="monthHeading">Jordan Poole</h2>
+                <p class="yearSummary" data-summary></p>
+                <div class="logScrollHead"><div class="run sortBar gameRow">
+                    <button type="button" class="sortBtn runDate" data-sort="date" data-first="desc" aria-sort="descending">Date</button>
+                    <button type="button" class="sortBtn gameOpp" data-sort="opp" data-first="asc">Opp</button>
+                    <button type="button" class="sortBtn gameResult" data-sort="margin" data-first="desc">Result</button>
+                    <span class="runStats">
+                        <button type="button" class="sortBtn" data-sort="0" data-first="desc">MIN</button>
+                        <button type="button" class="sortBtn" data-sort="1" data-first="desc">FG</button>
+                        <button type="button" class="sortBtn" data-sort="2" data-first="desc">FG%</button>
+                        <button type="button" class="sortBtn" data-sort="3" data-first="desc">3PT</button>
+                        <button type="button" class="sortBtn" data-sort="4" data-first="desc">3P%</button>
+                        <button type="button" class="sortBtn" data-sort="5" data-first="desc">FT</button>
+                        <button type="button" class="sortBtn" data-sort="6" data-first="desc">FT%</button>
+                        <button type="button" class="sortBtn" data-sort="ts" data-first="desc" title="True shooting: points per shot, counting free throws">TS%</button>
+                        <button type="button" class="sortBtn" data-sort="efg" data-first="desc" title="Effective field goal %: threes count 1.5 times">eFG%</button>
+                        <button type="button" class="sortBtn" data-sort="7" data-first="desc">REB</button>
+                        <button type="button" class="sortBtn" data-sort="8" data-first="desc">AST</button>
+                        <button type="button" class="sortBtn" data-sort="9" data-first="desc">BLK</button>
+                        <button type="button" class="sortBtn" data-sort="10" data-first="desc">STL</button>
+                        <button type="button" class="sortBtn" data-sort="11" data-first="desc">PF</button>
+                        <button type="button" class="sortBtn" data-sort="12" data-first="desc">TO</button>
+                        <button type="button" class="sortBtn" data-sort="13" data-first="desc">PTS</button>
+                    </span>
+                </div></div>
+                <div class="logScroll">
+                    <ul class="runList gameList"></ul>
+                </div>
+                <script type="application/json" class="recentGames">[["2026-12-24T00:30:00.000+00:00",2027,"reg","BKN","vs","SA","L","94-90","401910176","9","2-4","50.0","1-3","33.3","0-0","0.0","1","2","0","0","2","1","5"],["2026-12-22T00:30:00.000+00:00",2027,"reg","BKN","vs","POR","W","112-95","401910162","18","4-9","44.4","2-6","33.3","7-7","100.0","3","2","0","0","3","3","17"],["2026-12-20T20:00:00.000+00:00",2027,"reg","BKN","vs","WSH","W","105-102","401910149","16","1-4","25.0","1-2","50.0","0-0","0.0","1","1","1","0","1","4","3"],["2026-12-19T00:30:00.000+00:00",2027,"reg","BKN","vs","ORL","L","101-97","401910137","20","3-12","25.0","2-8","25.0","0-0","0.0","2","0","0","0","3","0","8"],["2026-12-17T00:30:00.000+00:00",2027,"reg","BKN","vs","DAL","L","124-118","401910122","16","3-7","42.9","2-5","40.0","0-0","0.0","2","0","0","0","5","2","8"],["2026-12-15T00:00:00.000+00:00",2027,"reg","BKN","@","DET","W","108-106","401910105","23","4-8","50.0","2-4","50.0","0-1","0.0","1","2","0","2","4","4","10"],["2026-12-13T20:00:00.000+00:00",2027,"reg","BKN","vs","BOS","L","115-105","401910098","8","1-3","33.3","1-2","50.0","0-0","0.0","1","2","0","0","1","0","3"],["2026-12-11T00:30:00.000+00:00",2027,"reg","NO","@","BKN","L","121-116 OT","401937110","17","1-5","20.0","1-5","20.0","5-5","100.0","3","3","0","0","3","0","8"],["2026-12-08T01:00:00.000+00:00",2027,"reg","NO","vs","GS","L","120-119","401937106","21","5-8","62.5","3-5","60.0","0-0","0.0","1","3","0","1","2","1","13"],["2026-12-03T01:00:00.000+00:00",2027,"reg","NO","vs","LAL","L","129-123","401910081","19","2-6","33.3","1-3","33.3","1-1","100.0","0","2","0","0","4","1","6"]]</script>
+            </section>
+            <section class="activities trackerPlayer" data-player="4709138">
+                <h2 class="monthHeading">Brandin Podziemski</h2>
+                <p class="yearSummary" data-summary></p>
+                <div class="logScrollHead"><div class="run sortBar gameRow">
+                    <button type="button" class="sortBtn runDate" data-sort="date" data-first="desc" aria-sort="descending">Date</button>
+                    <button type="button" class="sortBtn gameOpp" data-sort="opp" data-first="asc">Opp</button>
+                    <button type="button" class="sortBtn gameResult" data-sort="margin" data-first="desc">Result</button>
+                    <span class="runStats">
+                        <button type="button" class="sortBtn" data-sort="0" data-first="desc">MIN</button>
+                        <button type="button" class="sortBtn" data-sort="1" data-first="desc">FG</button>
+                        <button type="button" class="sortBtn" data-sort="2" data-first="desc">FG%</button>
+                        <button type="button" class="sortBtn" data-sort="3" data-first="desc">3PT</button>
+                        <button type="button" class="sortBtn" data-sort="4" data-first="desc">3P%</button>
+                        <button type="button" class="sortBtn" data-sort="5" data-first="desc">FT</button>
+                        <button type="button" class="sortBtn" data-sort="6" data-first="desc">FT%</button>
+                        <button type="button" class="sortBtn" data-sort="ts" data-first="desc" title="True shooting: points per shot, counting free throws">TS%</button>
+                        <button type="button" class="sortBtn" data-sort="efg" data-first="desc" title="Effective field goal %: threes count 1.5 times">eFG%</button>
+                        <button type="button" class="sortBtn" data-sort="7" data-first="desc">REB</button>
+                        <button type="button" class="sortBtn" data-sort="8" data-first="desc">AST</button>
+                        <button type="button" class="sortBtn" data-sort="9" data-first="desc">BLK</button>
+                        <button type="button" class="sortBtn" data-sort="10" data-first="desc">STL</button>
+                        <button type="button" class="sortBtn" data-sort="11" data-first="desc">PF</button>
+                        <button type="button" class="sortBtn" data-sort="12" data-first="desc">TO</button>
+                        <button type="button" class="sortBtn" data-sort="13" data-first="desc">PTS</button>
+                    </span>
+                </div></div>
+                <div class="logScroll">
+                    <ul class="runList gameList"></ul>
+                </div>
+                <script type="application/json" class="recentGames">[["2026-12-26T03:30:00.000+00:00",2027,"reg","GS","vs","DEN","L","116-108","401909101","34","5-11","45.5","3-7","42.9","3-4","75.0","5","3","0","2","3","0","16"],["2026-12-24T03:30:00.000+00:00",2027,"reg","GS","@","LAC","L","114-109","401910186","37","9-18","50.0","5-10","50.0","1-1","100.0","5","1","0","0","3","1","24"],["2026-12-23T03:30:00.000+00:00",2027,"reg","GS","vs","DAL","L","128-118","401910171","33","9-14","64.3","7-9","77.8","4-5","80.0","4","11","0","1","1","0","29"],["2026-12-21T01:00:00.000+00:00",2027,"reg","GS","@","MIL","W","116-101","401910157","34","6-12","50.0","3-9","33.3","0-0","0.0","5","3","0","1","2","3","15"],["2026-12-19T00:00:00.000+00:00",2027,"reg","GS","@","TOR","L","115-112","401910139","37","6-15","40.0","2-7","28.6","0-0","0.0","6","4","0","1","2","5","14"],["2026-12-17T00:00:00.000+00:00",2027,"reg","GS","@","IND","L","129-106","401910120","31","7-11","63.6","2-5","40.0","10-11","90.9","4","4","0","3","2","3","26"],["2026-12-15T01:00:00.000+00:00",2027,"reg","GS","@","MEM","L","135-129","401910110","30","1-7","14.3","1-4","25.0","1-2","50.0","6","5","0","0","2","5","4"],["2026-12-13T01:00:00.000+00:00",2027,"reg","GS","@","CLE","W","116-106","401910093","37","8-10","80.0","4-5","80.0","4-4","100.0","6","6","0","1","2","1","24"],["2026-12-11T03:00:00.000+00:00",2027,"reg","GS","vs","DEN","W","142-117","401937114","33","9-9","100.0","3-3","100.0","2-4","50.0","7","7","0","1","0","2","23"],["2026-12-08T01:00:00.000+00:00",2027,"reg","GS","@","NO","W","120-119","401937106","37","4-11","36.4","3-8","37.5","1-4","25.0","9","1","0","1","2","0","12"]]</script>
+            </section>
+            </div>
+            <p class="poweredBy">Game logs from <a href="https://www.espn.com/nba/" target="_blank" class="runLink">ESPN</a>; each result links to its box score.</p>
+        </div>
+    </div>
+    <script src="/scripts/nba-tracker.js?v=my4z3kv1"></script>
+
+    <script src="/scripts/extras.js?v=my4z3kv1"></script>
+</body>
+
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Night run · Oct 25</title>
+    <link rel="icon" type="image/jpeg" href="/images/profile.jpg?v=492ee647">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?v=492ee647">
+    <link rel="apple-touch-icon" href="/images/profile.jpg?v=492ee647">
+    <link rel="stylesheet" type="text/css" href="/styles/runningStyle.css?v=my4z3kv1">
+    <link rel="stylesheet" type="text/css" href="/styles/base.css?v=my4z3kv1">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata&family=Exo+2&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script>
+        // Apply the saved Extras setting before the page draws, so nothing flashes.
+        try { if (localStorage.getItem("extras") === "off") document.documentElement.classList.add("extras-off", "extras-fading"); } catch (e) {}
+    </script>
+</head>
+
+<body>
+    <button class="extrasToggle" type="button" role="switch" aria-checked="true" title="Show or hide the extra add-ons on this site">
+        <span class="extrasLabel">Extras (AI)</span>
+        <span class="extrasTrack" aria-hidden="true"><span class="extrasThumb"></span></span>
+    </button>
+
+    <p class="extrasNote">This page was created with AI. Turn <b>Extras</b> back on to view, or <a href="/">go home</a>.</p>
+
+
+    <div class="home">
+        <a href="/" class="underline">/home</a>
+    </div>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+    <div class="wrapper extra">
+        <div class="section runPage">
+            <a href="/running/" class="backLink">← All runs</a>
+            <h1 class="heading">Night run</h1>
+            <h3 class="subheading">Saturday, October 25, 2025 · recorded on Apple Watch</h3>
+
+            <div class="stats runPageStats">
+                <div class="stat"><div class="statLabel">Distance</div><div class="statValue">0.4 mi</div></div>
+                <div class="stat"><div class="statLabel">Moving time</div><div class="statValue">3:47</div></div>
+                <div class="stat"><div class="statLabel">Pace</div><div class="statValue">8:32 /mi</div></div><div class="stat"><div class="statLabel">Avg heart rate</div><div class="statValue">153 bpm</div></div><div class="stat"><div class="statLabel">Max heart rate</div><div class="statValue">156 bpm</div></div><div class="stat"><div class="statLabel">Calories</div><div class="statValue">42</div></div>
+            </div>
+            <div class="stats runPageStats weatherStats">
+                <div class="stat"><div class="statLabel">Temperature</div><div class="statValue">10°C</div><div class="statSub">feels like 7°C</div></div><div class="stat"><div class="statLabel">Conditions</div><div class="statValue weatherWords">Clear</div></div><div class="stat"><div class="statLabel">Humidity</div><div class="statValue">73%</div><div class="statSub">dew point 6°C</div></div><div class="stat"><div class="statLabel">Wind</div><div class="statValue">7 mph SE</div><div class="statSub">gusts 13 mph</div></div><div class="stat"><div class="statLabel">Air quality (AQI)</div><div class="statValue">46</div><div class="statSub">Good</div></div>
+            </div>
+            <p class="weatherNote">Weather and air quality (US AQI, CAMS data) near the start, mid-run, from <a href="https://open-meteo.com/" target="_blank" class="runLink">Open-Meteo</a>.</p>
+            <section class="card splitsCard">
+                <div class="statLabel">Splits</div>
+                <table class="splits">
+                    <thead><tr><th scope="col">Mile</th><th scope="col">Pace</th><th scope="col">Elev</th><th scope="col">Avg HR</th><th scope="col">Cadence</th></tr></thead>
+                    <tbody>
+                        <tr data-from="0" data-to="0.44"><td>0.44</td><td>8:31 /mi</td><td>-1 ft</td><td>153 bpm</td><td>–</td></tr>
+                    </tbody>
+                </table>
+            </section>
+            <section class="card runCharts">
+                <div class="runChartsHeader">
+                    <div class="statLabel">Over the run</div>
+
+                    <label class="windowPicker">Rolling average
+                        <select autocomplete="off" class="windowSelect">
+                            <option value="t300" selected>Last 5 min</option>
+                            <option value="t600">Last 10 min</option>
+                            <option value="d1609.344">Last mile</option>
+                        </select>
+                    </label>
+
+                </div>
+                <p class="chartNote">Each point averages the chosen window before it; near the start it averages everything so far.</p>
+
+                <div class="runChartsWrap">
+                    <div class="panelTitle">Elevation <span class="panelValue" data-for="elev"></span></div>
+                    <svg class="chart panel" data-metric="elev" viewBox="0 0 800 150" role="img" aria-label="Elevation over the run"></svg>
+                    <div class="panelTitle">Elevation change <span class="panelValue" data-for="gain"></span></div>
+                    <svg class="chart panel" data-metric="gain" viewBox="0 0 800 150" role="img" aria-label="Net elevation change so far over the run"></svg>
+                    <div class="panelTitle">Heart rate <span class="panelValue" data-for="hr"></span></div>
+                    <svg class="chart panel" data-metric="hr" viewBox="0 0 800 150" role="img" aria-label="Heart rate over the run"></svg>
+                    <div class="panelTitle">Cadence <span class="panelValue" data-for="cadence"></span></div>
+                    <svg class="chart panel" data-metric="cadence" viewBox="0 0 800 150" role="img" aria-label="Cadence over the run"></svg>
+                    <div class="panelTitle">Pace <span class="panelValue" data-for="pace"></span></div>
+                    <svg class="chart panel" data-metric="pace" viewBox="0 0 800 176" role="img" aria-label="Pace over the run"></svg>
+                </div>
+
+                <script type="application/json" class="runSeries">[[0,0,182.8,149],[5,12,182.8,149],[10,25,182.8,149],[15,38,182.8,149],[20,51,182.8,149],[25,65,182.9,149],[30,79,182.9,151],[35,91,182.9,151],[40,102,182.9,153],[45,114,182.9,155],[50,128,182.9,154],[55,143,182.9,156],[60,161,183,156],[65,180,183,156],[70,199,183,156],[75,220,183,156],[80,240,183,156],[85,259,183,156],[90,277,183,null],[95,293,183,null],[100,307,183,null],[105,321,183,null],[110,336,183,null],[115,352,183,null],[120,368,183,null],[125,382,183,null],[130,395,183,null],[135,408,183,null],[140,422,182.9,null],[145,438,182.9,null],[150,454,182.6,null],[155,472,182.5,null],[160,492,182.4,null],[165,515,182.3,null],[170,536,182.3,null],[175,556,182.2,null],[180,574,182.1,null],[185,590,182.1,null],[190,604,182.1,null],[195,619,182.1,null],[200,634,182.2,null],[205,651,182.3,null],[210,670,182.5,null],[215,688,182.6,null],[220,705,182.6,null],[225,714,182.5,null]]</script>
+            </section>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="/scripts/running.js?v=my4z3kv1"></script>
+    <script src="/scripts/run-charts.js?v=my4z3kv1"></script>
+    <script src="/scripts/flyover-runners.js?v=my4z3kv1"></script>
+    <script src="/scripts/run-flyover.js?v=my4z3kv1"></script>
+    <script src="/scripts/run-share.js?v=my4z3kv1"></script>
+
+    <script src="/scripts/extras.js?v=my4z3kv1"></script>
+</body>
+
+</html>

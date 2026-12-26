@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Morning run · Nov 22</title>
+    <link rel="icon" type="image/jpeg" href="/images/profile.jpg?v=492ee647">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?v=492ee647">
+    <link rel="apple-touch-icon" href="/images/profile.jpg?v=492ee647">
+    <link rel="stylesheet" type="text/css" href="/styles/runningStyle.css?v=my4z3kv1">
+    <link rel="stylesheet" type="text/css" href="/styles/base.css?v=my4z3kv1">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata&family=Exo+2&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script>
+        // Apply the saved Extras setting before the page draws, so nothing flashes.
+        try { if (localStorage.getItem("extras") === "off") document.documentElement.classList.add("extras-off", "extras-fading"); } catch (e) {}
+    </script>
+</head>
+
+<body>
+    <button class="extrasToggle" type="button" role="switch" aria-checked="true" title="Show or hide the extra add-ons on this site">
+        <span class="extrasLabel">Extras (AI)</span>
+        <span class="extrasTrack" aria-hidden="true"><span class="extrasThumb"></span></span>
+    </button>
+
+    <p class="extrasNote">This page was created with AI. Turn <b>Extras</b> back on to view, or <a href="/">go home</a>.</p>
+
+
+    <div class="home">
+        <a href="/" class="underline">/home</a>
+    </div>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+    <div class="wrapper extra">
+        <div class="section runPage">
+            <a href="/running/" class="backLink">← All runs</a>
+            <h1 class="heading">Morning run</h1>
+            <h3 class="subheading">Saturday, November 22, 2025 · recorded on Apple Watch</h3>
+
+            <div class="stats runPageStats">
+                <div class="stat"><div class="statLabel">Distance</div><div class="statValue">1.7 mi</div></div>
+                <div class="stat"><div class="statLabel">Moving time</div><div class="statValue">17:44</div></div>
+                <div class="stat"><div class="statLabel">Pace</div><div class="statValue">10:11 /mi</div></div><div class="stat"><div class="statLabel">90th percentile pace</div><div class="statValue">8:03 /mi</div><div class="statSub">during miles 1, 2</div></div><div class="stat"><div class="statLabel">Elevation gain</div><div class="statValue">9 ft</div></div><div class="stat"><div class="statLabel">Avg heart rate</div><div class="statValue">177 bpm</div></div><div class="stat"><div class="statLabel">Max heart rate</div><div class="statValue">190 bpm</div></div><div class="stat"><div class="statLabel">Calories</div><div class="statValue">204</div></div><div class="stat"><div class="statLabel">Elapsed time</div><div class="statValue">18:24</div></div>
+            </div>
+            <div class="stats runPageStats weatherStats">
+                <div class="stat"><div class="statLabel">Temperature</div><div class="statValue">5°C</div><div class="statSub">feels like 1°C</div></div><div class="stat"><div class="statLabel">Conditions</div><div class="statValue weatherWords">Clear</div></div><div class="stat"><div class="statLabel">Humidity</div><div class="statValue">81%</div><div class="statSub">dew point 2°C</div></div><div class="stat"><div class="statLabel">Wind</div><div class="statValue">9 mph N</div><div class="statSub">gusts 18 mph</div></div><div class="stat"><div class="statLabel">Air quality (AQI)</div><div class="statValue">58</div><div class="statSub">Moderate</div></div>
+            </div>
+            <p class="weatherNote">Weather and air quality (US AQI, CAMS data) near the start, mid-run, from <a href="https://open-meteo.com/" target="_blank" class="runLink">Open-Meteo</a>.</p>
+            <section class="card mapCard">
+                <div class="mapHeader">
+                    <div class="mapTitleRow">
+                    <div class="statLabel">Route <span class="mapNote">· start and finish hidden</span></div>
+                    <a class="mapShareBtn extra" href="/running/apple-20251122070117/map/" target="_blank" rel="noopener" title="Open this map full window in a new tab">
+                        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L8 8M11.5 9.5v3a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        Expand
+                    </a>
+                    </div>
+
+                    <span class="mapPickers">
+                    <label class="routeColorPicker mapViewPicker extra">View
+                    <select autocomplete="off" class="mapViewSelect">
+                        <option value="course">Course</option>
+                        <option value="map">Map flyover (BETA)</option>
+                        <option value="satellite">Satellite flyover (BETA)</option>
+                    </select>
+                    </label>
+                    <label class="routeColorPicker mapRunnerPicker extra" hidden>Runner
+                    <select autocomplete="off" class="mapRunnerSelect">
+                        <option value="dot">Dot</option>
+                        <option value="sahur">Tung Tung Tung Sahur</option>
+                        <option value="corn">Corn</option>
+                    </select>
+                    </label>
+                    <label class="routeColorPicker mapCameraPicker" hidden>Camera
+                    <select autocomplete="off" class="mapCameraSelect">
+                        <option value="back" selected>Back</option>
+                        <option value="front">Front</option>
+                    </select>
+                    </label>
+                    <label class="routeColorPicker">Color by
+                    <select autocomplete="off" class="routeColorSelect">
+                        <option value="none">None</option>
+                        <option value="pace">Pace</option>
+                        <option value="hr">Heart rate</option>
+                        <option value="elev">Elevation</option>
+                        <option value="grade">Elevation gain</option>
+                        <option value="cadence">Cadence</option>
+                    </select>
+                    </label>
+                    </span>
+
+                </div>
+                <div id="runMap" class="runMap" data-fast-at="0.487,1.089" data-segments='[&quot;uxs~FjlzuOP?P?P?NAN?P?P@N?NBN@PBP@N?N?JIBQ@W?W@W@U@W@U@WBUFUJSPGRENEHOMILDP?PARILGPKLQDW?]?S?SD[@WDWBUBW@SLKRDNLLJLJNBN?N?NCNCNENGNKLMLMLMLMLILILEPEPCLAN?LAN?NANAP?NANAN?PAN?N?N@N?N@N?N?L@L?N?L?P?R?P?P?NAL?N?N?N?NAL?N?L?N?LAN?L?N?L?NAP?N?N?P?NAN?N?N?N?LAP?L?N?P?P?PAR?R?T?R?T?R?R?R?R?RAP?P?NAN?PAN?N?L?PAN?N?N?N?N?PAPAPAP?PAPAP?NAN?L?NAN?N?N?LAN?L?N?L?N?L?N?L?P?N@P?N@P@N?P@P?N?NANAP?PAPAPALCPALAN?LAN?L?N?N?N?L?NAL?N?N?L?NA&quot;]' data-color-route='[[[41.88571,-87.63094,741,177,599,181,0.27,null],[41.88562,-87.63094,741,177,602,190,0.28,null],[41.88553,-87.63094,730,177,602,194,0.28,null],[41.88544,-87.63094,704,177,604,197,0.29,null],[41.88536,-87.63093,700,177,604,200,0.3,null],[41.88528,-87.63093,690,177,606,203,0.3,null],[41.88519,-87.63093,690,177,607,206,0.31,null],[41.8851,-87.63094,686,177,607,209,0.31,null],[41.88502,-87.63094,692,177,606,212,0.32,null],[41.88494,-87.63096,691,177,606,215,0.33,null],[41.88486,-87.63097,709,177,605,218,0.33,null],[41.88477,-87.63099,731,177,603,223,0.34,null],[41.88468,-87.631,719,177,602,227,0.34,null],[41.8846,-87.631,729,177,601,230,0.35,null],[41.88452,-87.631,714,177,601,235,0.36,null],[41.88446,-87.63095,718,177,601,243,0.36,null],[41.88444,-87.63086,718,177,602,250,0.36,null],[41.88443,-87.63074,706,177,602,253,0.37,null],[41.88443,-87.63062,700,177,601,257,0.38,null],[41.88442,-87.6305,606,177,601,260,0.38,null],[41.88441,-87.63039,593,177,601,263,0.39,null],[41.8844,-87.63027,593,177,600,266,0.4,null],[41.88439,-87.63016,582,177,600,269,0.4,null],[41.88438,-87.63004,575,177,600,272,0.41,null],[41.88436,-87.62993,578,177,600,275,0.41,null],[41.88432,-87.62982,573,177,600,278,0.42,null],[41.88426,-87.62972,572,177,600,281,0.43,null],[41.88417,-87.62968,575,177,600,284,0.43,null],[41.88407,-87.62965,576,177,601,287,0.44,null],[41.88399,-87.62962,571,177,601,290,0.45,null],[41.88394,-87.62954,568,177,601,293,0.45,null],[41.88401,-87.62949,564,177,601,299,0.46,null],[41.88394,-87.62952,560,177,600,307,0.46,null],[41.88385,-87.62952,556,177,600,311,0.47,null],[41.88376,-87.62951,550,177,600,313,0.48,null],[41.88366,-87.62946,536,177,600,317,0.48,null],[41.88359,-87.62942,510,177,600,319,0.49,null],[41.8835,-87.62936,509,177,600,322,0.49,null],[41.88343,-87.62927,511,177,600,325,0.5,null],[41.8834,-87.62915,510,177,600,328,0.51,null],[41.8834,-87.629,509,177,600,331,0.52,null],[41.8834,-87.6289,509,177,600,333,0.52,null],[41.8834,-87.6288,509,177,600,335,0.53,null],[41.88337,-87.62866,509,177,600,338,0.53,null],[41.88336,-87.62854,512,177,600,341,0.54,null],[41.88333,-87.62842,513,177,600,344,0.55,null],[41.88331,-87.62831,516,177,600,347,0.55,null],[41.88329,-87.62819,518,177,600,350,0.56,null],[41.88328,-87.62809,523,177,600,352,0.56,null],[41.88321,-87.62803,523,177,600,355,0.57,null],[41.88311,-87.62806,522,177,600,359,0.58,null],[41.88303,-87.62813,497,177,601,362,0.58,null],[41.88296,-87.62819,492,177,601,365,0.59,null],[41.88289,-87.62825,494,177,601,367,0.6,null],[41.88281,-87.62827,495,177,601,370,0.6,null],[41.88273,-87.62827,502,177,601,373,0.61,null],[41.88265,-87.62827,502,177,601,376,0.61,null],[41.88257,-87.62825,504,177,601,379,0.62,null],[41.88249,-87.62823,504,177,601,382,0.62,null],[41.88241,-87.6282,508,177,601,385,0.63,null],[41.88233,-87.62816,508,177,601,388,0.64,null],[41.88225,-87.6281,516,177,602,392,0.64,null],[41.88218,-87.62803,517,177,602,394,0.65,null],[41.88211,-87.62796,522,177,601,398,0.65,null],[41.88204,-87.62789,522,177,601,401,0.66,null],[41.88197,-87.62782,526,177,601,404,0.67,null],[41.8819,-87.62777,526,177,601,407,0.67,null],[41.88183,-87.62772,530,177,601,409,0.68,null],[41.88176,-87.62769,531,177,601,412,0.68,null],[41.88167,-87.62766,531,177,601,416,0.69,null],[41.88158,-87.62764,538,177,601,420,0.7,null],[41.88151,-87.62763,540,177,601,423,0.7,null],[41.88143,-87.62763,546,177,602,427,0.71,null],[41.88136,-87.62762,546,177,602,429,0.71,null],[41.88128,-87.62762,549,177,602,432,0.72,null],[41.8812,-87.62761,549,177,602,435,0.72,null],[41.88112,-87.6276,550,177,602,438,0.73,null],[41.88103,-87.6276,551,177,602,442,0.73,null],[41.88095,-87.62759,551,177,602,445,0.74,null],[41.88087,-87.62758,551,177,602,448,0.75,null],[41.88079,-87.62758,552,177,601,451,0.75,null],[41.8807,-87.62757,554,177,601,454,0.76,null],[41.88062,-87.62757,554,177,601,457,0.76,null],[41.88054,-87.62757,558,177,601,460,0.77,null],[41.88046,-87.62758,560,177,600,463,0.77,null],[41.88038,-87.62758,560,177,600,466,0.78,null],[41.8803,-87.62759,563,177,600,469,0.79,null],[41.88022,-87.62759,563,177,600,472,0.79,null],[41.88014,-87.62759,565,177,600,475,0.8,null],[41.88007,-87.6276,565,177,600,478,0.8,null],[41.88,-87.6276,566,177,600,481,0.81,null],[41.87992,-87.6276,568,177,600,484,0.81,null],[41.87985,-87.6276,568,177,601,487,0.82,null],[41.87976,-87.6276,570,177,601,491,0.82,null],[41.87966,-87.6276,578,177,601,495,0.83,null],[41.87957,-87.6276,593,177,600,499,0.84,null],[41.87948,-87.6276,605,177,600,503,0.84,null],[41.8794,-87.62759,617,177,600,506,0.85,null],[41.87933,-87.62759,625,177,600,509,0.85,null],[41.87925,-87.62759,638,177,599,512,0.86,null],[41.87917,-87.62759,644,177,599,515,0.86,null],[41.87909,-87.62759,654,177,599,518,0.87,null],[41.87901,-87.62758,660,177,599,521,0.88,null],[41.87894,-87.62758,659,177,599,524,0.88,null],[41.87886,-87.62758,659,177,600,527,0.89,null],[41.87879,-87.62758,659,177,600,530,0.89,null],[41.87871,-87.62758,654,177,601,533,0.9,null],[41.87864,-87.62757,654,177,601,536,0.9,null],[41.87856,-87.62757,640,177,601,539,0.91,null],[41.87849,-87.62757,640,177,601,542,0.91,null],[41.87841,-87.62757,642,177,601,545,0.92,null],[41.87834,-87.62757,634,177,601,548,0.92,null],[41.87826,-87.62756,634,177,601,551,0.93,null],[41.87817,-87.62756,631,177,601,555,0.93,null],[41.87809,-87.62756,632,177,601,559,0.94,null],[41.87801,-87.62756,622,177,601,563,0.95,null],[41.87792,-87.62756,622,177,601,568,0.95,null],[41.87784,-87.62755,614,177,600,573,0.96,null],[41.87776,-87.62755,616,177,600,578,0.96,null],[41.87768,-87.62755,610,177,600,584,0.97,null],[41.8776,-87.62755,611,177,600,590,0.97,null],[41.87752,-87.62755,607,177,600,596,0.98,null],[41.87745,-87.62754,608,177,600,601,0.98,null],[41.87736,-87.62754,610,177,600,607,0.99,null],[41.87729,-87.62754,611,177,601,611,1,null],[41.87721,-87.62754,613,177,601,615,1,null],[41.87712,-87.62754,622,177,601,619,1.01,null],[41.87703,-87.62754,628,177,601,622,1.01,null],[41.87694,-87.62753,647,177,601,625,1.02,null],[41.87684,-87.62753,657,177,601,628,1.03,null],[41.87674,-87.62753,674,177,601,631,1.03,null],[41.87663,-87.62753,679,177,601,634,1.04,null],[41.87653,-87.62753,687,177,601,636,1.05,null],[41.87642,-87.62753,689,177,601,640,1.06,null],[41.87632,-87.62753,689,177,601,643,1.06,null],[41.87622,-87.62753,682,177,600,646,1.07,null],[41.87612,-87.62753,669,177,600,649,1.08,null],[41.87602,-87.62753,651,177,600,652,1.08,null],[41.87592,-87.62752,642,177,599,656,1.09,null],[41.87583,-87.62752,630,177,599,658,1.1,null],[41.87574,-87.62752,611,177,598,662,1.1,null],[41.87566,-87.62751,605,177,598,664,1.11,null],[41.87558,-87.62751,598,177,598,668,1.12,null],[41.87549,-87.6275,592,177,598,671,1.12,null],[41.87541,-87.6275,591,177,599,675,1.13,null],[41.87533,-87.6275,590,177,599,680,1.13,null],[41.87526,-87.6275,594,177,599,684,1.14,null],[41.87517,-87.62749,600,177,599,691,1.14,null],[41.87509,-87.62749,599,177,599,697,1.15,null],[41.87501,-87.62749,616,177,599,703,1.16,null],[41.87493,-87.62749,614,177,599,708,1.16,null],[41.87485,-87.62749,613,177,599,713,1.17,null],[41.87477,-87.62749,622,177,598,718,1.17,null],[41.87468,-87.62748,622,177,598,723,1.18,null],[41.87459,-87.62747,624,177,598,727,1.18,null],[41.8745,-87.62746,624,177,598,731,1.19,null],[41.87441,-87.62746,628,177,598,735,1.2,null],[41.87432,-87.62745,623,177,599,738,1.2,null],[41.87423,-87.62744,632,177,599,741,1.21,null],[41.87414,-87.62744,633,177,599,744,1.22,null],[41.87406,-87.62743,628,177,599,747,1.22,null],[41.87398,-87.62743,633,177,599,750,1.23,null],[41.87391,-87.62743,630,177,599,753,1.23,null],[41.87383,-87.62742,632,177,599,756,1.24,null],[41.87375,-87.62742,627,177,599,759,1.24,null],[41.87367,-87.62742,625,177,599,762,1.25,null],[41.87359,-87.62742,613,177,599,765,1.25,null],[41.87352,-87.62741,607,177,599,768,1.26,null],[41.87344,-87.62741,595,177,599,771,1.27,null],[41.87337,-87.62741,585,177,599,774,1.27,null],[41.87329,-87.62741,579,177,599,777,1.28,null],[41.87322,-87.62741,580,177,599,780,1.28,null],[41.87314,-87.62741,582,177,599,783,1.29,null],[41.87307,-87.62741,586,177,600,786,1.29,null],[41.87299,-87.62741,599,177,600,789,1.3,null],[41.87292,-87.62741,607,177,600,792,1.3,null],[41.87283,-87.62741,614,177,600,796,1.31,null],[41.87275,-87.62742,638,177,600,799,1.31,null],[41.87266,-87.62742,645,177,600,802,1.32,null],[41.87258,-87.62743,660,177,600,805,1.33,null],[41.87249,-87.62744,676,176,600,808,1.33,null],[41.87241,-87.62744,693,176,600,811,1.34,null],[41.87232,-87.62745,707,175,600,814,1.34,null],[41.87223,-87.62745,717,175,601,817,1.35,null],[41.87215,-87.62745,722,174,601,820,1.36,null],[41.87207,-87.62744,730,174,601,823,1.36,null],[41.87199,-87.62743,719,174,601,826,1.37,null],[41.8719,-87.62743,715,174,601,829,1.37,null],[41.87181,-87.62742,715,174,600,832,1.38,null],[41.87172,-87.62741,714,173,600,835,1.39,null],[41.87163,-87.6274,718,173,600,838,1.39,null],[41.87156,-87.62738,722,173,599,841,1.4,null],[41.87147,-87.62737,715,173,598,845,1.4,null],[41.8714,-87.62736,720,173,598,851,1.41,null],[41.87132,-87.62736,714,172,598,858,1.41,null],[41.87125,-87.62735,721,172,598,864,1.42,null],[41.87117,-87.62735,733,172,598,870,1.42,null],[41.8711,-87.62735,744,172,599,876,1.43,null],[41.87102,-87.62735,760,171,599,882,1.43,null],[41.87094,-87.62735,763,171,599,889,1.44,null],[41.87086,-87.62735,776,171,599,895,1.45,null],[41.87079,-87.62735,790,171,598,900,1.45,null],[41.87071,-87.62734,790,170,598,906,1.46,null],[41.87064,-87.62734,805,170,598,911,1.46,null],[41.87056,-87.62734,807,170,598,918,1.47,null],[41.87048,-87.62734,821,170,598,924,1.47,null],[41.87041,-87.62734,821,170,598,929,1.48,null],[41.87033,-87.62733,835,169,598,933,1.48,null]]]'></div>
+
+                <div class="paceLegend" hidden>
+                    <span class="paceLegendEnd"><span class="legendLowLabel"></span> <b class="legendLow"></b></span>
+                    <span class="paceLegendBar" aria-hidden="true"></span>
+                    <span class="paceLegendEnd"><b class="legendHigh"></b> <span class="legendHighLabel"></span></span>
+                </div>
+
+            </section>
+            <section class="card splitsCard">
+                <div class="statLabel">Splits</div>
+                <p class="chartNote splitsNote"><span class="fastFlag" aria-hidden="true">★</span> 90th percentile pace</p>
+                <table class="splits">
+                    <thead><tr><th scope="col">Mile</th><th scope="col">Pace</th><th scope="col">Elev</th><th scope="col">Avg HR</th><th scope="col">Cadence</th></tr></thead>
+                    <tbody>
+                        <tr data-from="0" data-to="1"><td>1</td><td>10:14 /mi <span class="fastFlag" role="img" aria-label="90th percentile pace">★</span></td><td>+3 ft</td><td>177 bpm</td><td>–</td></tr>
+                        <tr data-from="1" data-to="1.74"><td>0.74</td><td>10:59 /mi <span class="fastFlag" role="img" aria-label="90th percentile pace">★</span></td><td>-3 ft</td><td>172 bpm</td><td>–</td></tr>
+                    </tbody>
+                </table>
+            </section>
+            <section class="card runCharts" data-fast-at="0.487,1.089">
+                <div class="runChartsHeader">
+                    <div class="statLabel">Over the run</div>
+
+                    <label class="windowPicker">Rolling average
+                        <select autocomplete="off" class="windowSelect">
+                            <option value="t300" selected>Last 5 min</option>
+                            <option value="t600">Last 10 min</option>
+                            <option value="d1609.344">Last mile</option>
+                        </select>
+                    </label>
+
+                </div>
+                <p class="chartNote">Each point averages the chosen window before it; near the start it averages everything so far.<br>Dotted lines mark 90th percentile pace</p>
+
+                <div class="runChartsWrap">
+                    <div class="panelTitle">Elevation <span class="panelValue" data-for="elev"></span></div>
+                    <svg class="chart panel" data-metric="elev" viewBox="0 0 800 150" role="img" aria-label="Elevation over the run"></svg>
+                    <div class="panelTitle">Elevation change <span class="panelValue" data-for="gain"></span></div>
+                    <svg class="chart panel" data-metric="gain" viewBox="0 0 800 150" role="img" aria-label="Net elevation change so far over the run"></svg>
+                    <div class="panelTitle">Heart rate <span class="panelValue" data-for="hr"></span></div>
+                    <svg class="chart panel" data-metric="hr" viewBox="0 0 800 150" role="img" aria-label="Heart rate over the run"></svg>
+                    <div class="panelTitle">Cadence <span class="panelValue" data-for="cadence"></span></div>
+                    <svg class="chart panel" data-metric="cadence" viewBox="0 0 800 150" role="img" aria-label="Cadence over the run"></svg>
+                    <div class="panelTitle">Pace <span class="panelValue" data-for="pace"></span></div>
+                    <svg class="chart panel" data-metric="pace" viewBox="0 0 800 176" role="img" aria-label="Pace over the run"></svg>
+                </div>
+
+                <script type="application/json" class="runSeries">[[0,0,182.2,177],[5,8,182.3,177],[10,18,182.5,177],[15,32,182.9,177],[20,47,183.3,177],[25,65,183.6,177],[30,84,183.8,177],[35,105,183.8,177],[40,126,183.5,177],[45,146,183,177],[50,164,182.4,177],[55,181,181.7,177],[60,195,181.1,177],[65,206,180.6,177],[70,215,180.3,177],[75,226,180,177],[80,237,179.9,177],[85,248,180.4,177],[90,258,181,177],[101,275,182.7,177],[106,284,183.2,177],[111,296,183.5,177],[116,311,183.7,177],[121,326,183.6,177],[126,342,183.4,177],[131,358,183.1,177],[136,375,182.8,177],[141,389,182.6,177],[146,400,182.6,177],[151,408,182.5,177],[185,441,182.5,177],[190,446,182.9,177],[195,461,183.4,177],[200,477,184,177],[205,493,184.6,177],[210,509,184.9,177],[215,525,184.7,177],[220,537,184.4,177],[225,549,183.9,177],[230,562,183.5,177],[235,572,183.2,177],[240,577,183.1,177],[245,581,183.2,177],[250,587,183.4,177],[255,602,183.5,177],[260,618,183.3,177],[265,634,183.1,177],[270,650,183,177],[275,666,183,177],[280,684,183,177],[285,702,183,177],[290,719,183.1,177],[295,731,183.2,177],[300,737,183.1,177],[305,741,182.9,177],[310,752,182.8,177],[315,770,182.8,177],[320,790,182.8,177],[325,808,182.8,177],[330,826,182.8,177],[335,848,182.8,177],[340,867,182.8,177],[345,884,182.9,177],[350,901,182.9,177],[355,916,183,177],[360,934,183,177],[365,951,183.1,177],[370,967,183.1,177],[375,982,183.1,177],[380,997,183.1,177],[385,1012,183.2,177],[390,1028,183.3,177],[395,1045,183.4,177],[400,1061,183.3,177],[405,1077,183.3,177],[410,1092,183.3,177],[415,1106,183.3,177],[420,1119,183.3,177],[425,1132,183.3,177],[430,1146,183.4,177],[435,1161,183.5,177],[440,1176,183.5,177],[445,1191,183.5,177],[450,1207,183.4,177],[455,1222,183.2,177],[460,1238,183.1,177],[465,1253,183,177],[470,1268,182.9,177],[475,1282,182.9,177],[480,1296,182.9,177],[485,1310,183,177],[490,1323,183.1,177],[495,1336,183.1,177],[500,1349,183,177],[505,1363,182.9,177],[510,1377,182.8,177],[515,1391,182.6,177],[520,1406,182.5,177],[525,1420,182.6,177],[530,1435,182.8,177],[535,1449,183.1,177],[540,1463,183.2,177],[545,1477,183.3,177],[550,1491,183.3,177],[555,1504,183.2,177],[560,1516,183.2,177],[565,1527,183.1,177],[570,1536,183.1,177],[575,1545,183,177],[580,1553,182.9,177],[585,1560,182.8,177],[590,1567,182.8,177],[595,1575,182.8,177],[600,1582,182.8,177],[605,1591,182.8,177],[610,1601,183,177],[615,1612,183.1,177],[620,1625,183.2,177],[625,1641,183.2,177],[630,1659,183.2,177],[635,1683,183.2,177],[640,1702,183.2,177],[645,1718,183.1,177],[650,1737,183,177],[655,1755,182.8,177],[660,1772,182.5,177],[665,1788,182.4,177],[670,1802,182.3,177],[675,1814,182.4,177],[680,1823,182.5,177],[685,1832,182.6,177],[690,1840,182.6,177],[695,1847,182.7,177],[700,1855,182.6,177],[705,1863,182.6,177],[710,1871,182.5,177],[715,1880,182.5,177],[720,1889,182.4,177],[725,1901,182.3,177],[730,1913,182.3,177],[735,1928,182.3,177],[740,1945,182.5,177],[745,1961,182.6,177],[750,1976,182.6,177],[755,1990,182.6,177],[760,2005,182.5,177],[765,2020,182.5,177],[770,2034,182.5,177],[775,2048,182.5,177],[780,2062,182.6,177],[785,2076,182.7,177],[790,2090,182.8,177],[795,2103,182.9,177],[800,2118,182.9,177],[805,2134,183,177],[810,2150,183,177],[815,2166,183,177],[820,2182,183.1,177],[825,2197,183.1,177],[830,2213,183.1,177],[835,2230,183,177],[840,2246,182.8,177],[845,2258,182.6,177],[850,2265,182.4,177],[855,2272,182.3,177],[860,2278,182.3,177],[865,2285,182.3,177],[870,2292,182.3,177],[875,2299,182.4,177],[880,2306,182.5,177],[885,2312,182.5,177],[890,2319,182.5,177],[895,2327,182.5,177],[900,2335,182.4,165],[905,2342,182.3,165],[910,2350,182.2,165],[915,2356,182.2,165],[920,2363,182.2,165],[925,2371,182.2,165],[930,2380,182.3,165],[935,2391,182.4,165],[940,2408,182.5,165],[945,2425,182.6,165],[950,2440,182.6,165],[955,2452,182.6,165],[960,2467,182.8,165],[965,2482,182.9,165],[970,2492,183,165],[975,2498,183.2,165],[980,2503,183.3,165],[985,2510,183.3,165],[990,2519,183.4,165],[995,2528,183.4,165],[1000,2537,183.4,165],[1005,2547,183.4,165],[1010,2556,183.4,165],[1015,2565,183.4,165],[1020,2574,183.4,165],[1025,2584,183.4,165],[1030,2592,183.4,165],[1035,2601,183.4,165],[1040,2612,183.2,165],[1045,2623,182.8,165],[1050,2641,182.3,165],[1055,2658,182.2,165],[1060,2674,182.3,165],[1065,2689,182.1,165],[1070,2701,182,165],[1075,2719,182,165],[1080,2731,182,165],[1085,2746,182,165],[1090,2761,182,165],[1095,2781,182.1,165],[1100,2797,182.1,165],[1102,2802,182.1,165]]</script>
+            </section>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="/scripts/running.js?v=my4z3kv1"></script>
+    <script src="/scripts/run-charts.js?v=my4z3kv1"></script>
+    <script src="/scripts/flyover-runners.js?v=my4z3kv1"></script>
+    <script src="/scripts/run-flyover.js?v=my4z3kv1"></script>
+    <script src="/scripts/run-share.js?v=my4z3kv1"></script>
+
+    <script src="/scripts/extras.js?v=my4z3kv1"></script>
+</body>
+
+</html>

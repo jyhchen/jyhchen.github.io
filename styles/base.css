@@ -1,0 +1,258 @@
+/* Shared rules, loaded after each page's own stylesheet. */
+
+/* The page gradient sits on its own layer pinned behind everything (html::before), so
+   scrolling just slides the page over it. A "background-attachment: fixed" gradient made
+   the browser repaint the whole screen on every scroll step. */
+html {
+    /* Always keep room for the scrollbar, so pages that scroll and pages that
+       don't are the same width and nothing pinned to the right edge (like the
+       Extras switch) shifts when you move between them. */
+    scrollbar-gutter: stable;
+    min-height: 100%;
+    height: auto;
+    background: rgb(238, 188, 59);
+}
+
+html::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(174deg, rgba(255, 236, 203, 1) 0%, rgba(238, 188, 59, 1) 55%, rgba(255, 132, 0, 1) 100%);
+}
+
+body {
+    min-height: 100vh;
+    height: auto;
+    background: transparent;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Fade between pages when clicking internal links. Uses the browser's
+   built-in cross-page View Transitions (Chrome/Edge, Safari 18.2+);
+   other browsers just switch pages instantly as before. */
+@view-transition {
+    navigation: auto;
+}
+
+/* Keep the gradient steady underneath so only the content fades. */
+::view-transition {
+    background: linear-gradient(174deg, rgba(255, 236, 203, 1) 0%, rgba(238, 188, 59, 1) 55%, rgba(255, 132, 0, 1) 100%);
+}
+
+::view-transition-old(root) {
+    animation: page-fade-out 200ms ease-in both;
+}
+
+::view-transition-new(root) {
+    animation: page-fade-in 300ms ease-out 150ms both;
+}
+
+@keyframes page-fade-out {
+    to { opacity: 0; }
+}
+
+@keyframes page-fade-in {
+    from { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    @view-transition {
+        navigation: none;
+    }
+}
+
+/* ---------------------------------------------------------------- Extras
+   Elements with class="extra" are add-ons; the switch fades them out. */
+
+.extra {
+    transition: opacity 300ms ease;
+}
+
+html.extras-fading .extra {
+    opacity: 0;
+    pointer-events: none;
+}
+
+html.extras-off .extra {
+    display: none !important;
+}
+
+.extrasNote {
+    display: none;
+}
+
+html.extras-off .extrasNote {
+    display: block;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(90vw, 420px);
+    margin: 0;
+    padding: 18px 22px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 8px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 110%;
+    text-align: center;
+}
+
+.extrasNote a {
+    color: black;
+}
+
+.extrasToggle {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px 6px 12px;
+    border: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.55);
+    font-family: 'Inconsolata', monospace;
+    font-weight: bold;
+    font-size: 15px;
+    color: black;
+    cursor: pointer;
+}
+
+.extrasToggle:hover {
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.extrasToggle:focus-visible {
+    outline: 2px solid black;
+    outline-offset: 2px;
+}
+
+.extrasTrack {
+    position: relative;
+    width: 34px;
+    height: 20px;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.25);
+    transition: background 200ms ease;
+}
+
+.extrasThumb {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: white;
+    transition: transform 200ms ease;
+}
+
+/* The switch's look comes from the class the <head> script sets before the page
+   draws, so it never shows the wrong state first. "On" unless extras are off. */
+.extrasTrack {
+    background: black;
+}
+
+.extrasThumb {
+    transform: translateX(14px);
+}
+
+html.extras-fading .extrasTrack {
+    background: rgba(0, 0, 0, 0.25);
+}
+
+html.extras-fading .extrasThumb {
+    transform: none;
+}
+
+/* Keep the switch still while the page content fades between pages. */
+.extrasToggle {
+    view-transition-name: extras-toggle;
+}
+
+::view-transition-group(extras-toggle),
+::view-transition-old(extras-toggle),
+::view-transition-new(extras-toggle) {
+    animation: none;
+}
+
+::view-transition-old(extras-toggle) {
+    display: none;
+}
+
+/* Phones and narrow windows: stack everything and shrink the big margins. */
+@media (max-width: 700px) {
+    body {
+        flex-direction: column;
+        align-items: stretch;
+        padding-top: 40px; /* room for the Extras switch */
+    }
+
+    .extrasToggle {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        font-size: 13px;
+    }
+
+    .wrapper {
+        display: block;
+    }
+
+    .home {
+        margin: 24px 24px 0;
+    }
+
+    .section {
+        margin: 16px 24px 40px;
+    }
+
+    h1,
+    .mainHeading {
+        font-size: 220%;
+    }
+
+    /* Home page */
+    .navBar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 160%;
+        padding: 24px 12px 0;
+        margin: 0;
+    }
+
+    .navBar li {
+        margin: 6px 10px;
+    }
+
+    .main {
+        margin: 24px;
+        max-width: none;
+    }
+
+    .profile-picture {
+        width: 180px;
+        height: auto;
+    }
+
+    /* Projects page */
+    .projItem {
+        flex-direction: column;
+        margin-bottom: 2em;
+    }
+
+    .projImg {
+        width: 100%;
+        height: auto;
+        margin: 0 0 0.5em;
+    }
+}
