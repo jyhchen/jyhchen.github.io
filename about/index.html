@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About</title>
+    <link rel="icon" type="image/jpeg" href="/images/profile.jpg?v=492ee647">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?v=492ee647">
+    <link rel="apple-touch-icon" href="/images/profile.jpg?v=492ee647">
+    <link rel="stylesheet" type="text/css" href="/styles/aboutStyle.css?v=myembf7a">
+    <link rel="stylesheet" type="text/css" href="/styles/base.css?v=myembf7a">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata&family=Exo+2&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script>
+        // Apply the saved Extras setting before the page draws, so nothing flashes.
+        try { if (localStorage.getItem("extras") === "off") document.documentElement.classList.add("extras-off", "extras-fading"); } catch (e) {}
+    </script>
+</head>
+
+<body>
+    <button class="extrasToggle" type="button" role="switch" aria-checked="true" title="Show or hide the extra add-ons on this site">
+        <span class="extrasLabel">Extras (AI)</span>
+        <span class="extrasTrack" aria-hidden="true"><span class="extrasThumb"></span></span>
+    </button>
+
+
+    <div class="home">
+        <a href="/" class="underline">/home</a>
+    </div>
+
+    <div class="wrapper">
+        <div class="section">
+            <div class="about">
+                <h1 class="heading">About Me</h1>
+                <ul class="aboutList">
+                    <li>From Hsinchu, Taiwan by way of San Jose, California</li>
+                    <li>BS Data Science and Business Administration, Northeastern University</li>
+                    <li>Pitch model aficionado, hat collector, wanderer, movie soundtrack enthusiast, and massive fan of 40-minute lifts</li>
+                </ul>
+            </div>
+            <div class="current">
+                <h1 class="heading">Currently:</h1>
+                <ul class="currentList">
+                    <li>Training for the Milwaukee Marathon (April 2027)</li>
+                    <li>Learning Bayesian statistics and causal inference (Statistical Rethinking ftw!)</li>
+                </ul>
+            </div>
+            <div class="current">
+                <h1 class="heading">Previously:</h1>
+                <ul class="currentList">
+                    <li>Data Analyst and Student Manager; Northeastern Baseball (Jan '20 - Dec '23)</li>
+                    <li><a href="https://wrbbsports.com/author/justinchen/" class="abtLnk" target="_blank">Writing</a> and broadcasting with <a href="https://wrbbsports.com/" class="abtLnk" target="_blank">WRBB Sports</a> (Jan '22 - Dec '23)</li>
+                    <li>Quantitative Analytics Associate; Philadelphia Phillies (June '23 - Sept '23)</li>
+                    <li>Baseball Systems Development Co-op; Baltimore Orioles (July '21 - Jan '22)</li>
+                    <li>Web Analytics Co-op; Harvard Business Review (July '22 - Dec '22)</li>
+                </ul>
+            </div>
+            <div class="current">
+                <h1 class="heading">This Site</h1>
+                <ul class="currentList">
+                    <li>Stack: Eleventy, Nunjucks, and plain CSS and JavaScript, hosted on GitHub Pages</li>
+                    <li>AI tools: much of this site's recent code has been written with AI coding tools. To turn off AI-aided features, use the Extras toggle or visit <a href="/og" class="abtLnk">jyhchen.github.io/og</a></li>
+                    <li>Refresh cadence: every 2 hours on a cron job, plus every code push, built by GitHub Actions</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="/scripts/extras.js?v=myembf7a"></script>
+</body>
+
+</html>
